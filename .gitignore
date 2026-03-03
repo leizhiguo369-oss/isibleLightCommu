@@ -35,3 +35,44 @@ Thumbs.db
 
 # Log files
 *.log
+
+# Gradle wrapper and distribution (large files)
+gradle-8.0/
+gradle-8.0-bin.zip
+gradle-wrapper.jar
+
+# Local Gradle installation
+gradle/
+
+# APK files
+*.apk
+*.ap_
+
+# Android Studio
+.navigation/
+captures/
+
+# External native build folder generated in Android Studio 2.2 and later
+.externalNativeBuild
+
+# Freeline
+freeline.py
+freeline/
+freeline_project_description.json
+
+# fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+fastlane/readme.md
+
+# Version control
+vcs.xml
+
+# lint
+lint/intermediates/
+lint/generated/
+lint/outputs/
+lint/tmp/
+lint/reports/
