@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Visible Light Commu</string>
+    <string name="exposure_time_label">Exposure Time (μs):</string>
+    <string name="sensitivity_label">Sensitivity (ISO):</string>
+    <string name="permission_camera_rationale">This app needs access to your camera to detect VLC signals.</string>
+    <string name="permission_camera_denied">Camera permission is required for this app to function.</string>
+    <string name="permission_camera_settings">Go to Settings</string>
+    <string name="permission_camera_cancel">Cancel</string>
+</resources>

@@ -1,0 +1,37 @@
+# Android
+.gradle
+.idea
+local.properties
+*.iml
+*.hprof
+.cxx/
+*.keystore
+!debug.keystore
+
+# Build outputs
+build/
+out/
+
+# Generated files
+bin/
+gen/
+
+# Test coverage
+coverage/
+
+# Temporary files
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Log files
+*.log
